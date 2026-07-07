@@ -1,0 +1,21 @@
+<!--
+  Add these inside the <manifest> tag of:
+  android/app/src/main/AndroidManifest.xml
+
+  This is the single most common place teams lose time — missing or
+  misplaced permissions here will silently break GPS or SMS at runtime
+  even though the Dart code is correct. Add these BEFORE you start
+  wiring up location/SMS in Week 2-3.
+-->
+
+<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+<uses-permission android:name="android.permission.SEND_SMS" />
+<uses-permission android:name="android.permission.READ_PHONE_STATE" />
+<uses-permission android:name="android.permission.INTERNET" />
+<!--
+  INTERNET is only needed for: (a) downloading map tiles during
+  development before you bundle them as assets, and (b) the optional
+  Phase 2 sync layer. The core offline SOS flow does not require it
+  at runtime once tiles are bundled locally.
+-->

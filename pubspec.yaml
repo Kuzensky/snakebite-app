@@ -1,0 +1,45 @@
+name: snakebite_sos
+description: Offline-first snakebite emergency response app (Android MVP)
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Local storage (no native setup, pure Dart)
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # GPS, fully offline-capable
+  geolocator: ^11.0.0
+
+  # Native Android SMS sending (no internet required)
+  telephony: ^0.2.0
+
+  # Offline maps using OSM/MBTiles
+  flutter_map: ^6.1.0
+  latlong2: ^0.9.1
+
+  # Permission handling (location, SMS)
+  permission_handler: ^11.3.0
+
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.8
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/firstaid/
+    - assets/images/snakes/
+    - assets/maps/pilot_province/
+    - assets/data/
